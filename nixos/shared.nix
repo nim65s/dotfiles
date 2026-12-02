@@ -109,11 +109,13 @@
     settings = {
       accept-flake-config = false;
       extra-substituters = [
+        "https://nix.laas.fr"
         "https://gepetto.cachix.org"
         "https://nix-community.cachix.org"
         "https://attic.iid.ciirc.cvut.cz/ros"
       ];
       extra-trusted-public-keys = [
+        "nix.laas.fr-1:HVo0c+HTmP/MUqVBXiovoKYK60/GKQXR2KVzu2ZLepc="
         "gepetto.cachix.org-1:toswMl31VewC0jGkN6+gOelO2Yom0SOHzPwJMY2XiDY="
         "nix-community.cachix.org-1:mB9FSh9qf2dCimDSUo8Zy7bkq5CX+/rkCWyvRCYg3Fs="
         "ros:JR95vUYsShSqfA1VTYoFt1Nz6uXasm5QrcOsGry9f6Q="
