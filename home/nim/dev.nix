@@ -14,72 +14,73 @@
     # keep-sorted start
     black
     bloom
-    pdfpc
-    kdePackages.kolourpaint
-    d-spy
-    pdfarranger
-    slint-viewer
-    meshlab
-    meld
-    nurl
-    kcov
-    mesa-demos
     cage
+    cargo
+    cargo-binstall
+    cargo-release
+    cmeel
+    cntr
+    colcon
+    d-spy
+    deadnix
+    dockgen
+    dos2unix
+    erdtree
+    ffmpeg
+    flakoboros
+    formatjson5
+    gazebros2nix
+    ghostscript
+    git-statuses
+    hugo
     iosevka
     iosevka-aile
     iosevka-etoile
     iosevka-term
-    zeal
-    kdePackages.okular
-    signal-desktop
-    cargo
-    cmeel
-    colcon
-    dockgen
-    ffmpeg
-    flakoboros
-    gazebros2nix
-    hugo
     jrl-cmakemodules-scripts
+    just
+    kcov
+    kdePackages.kolourpaint
+    kdePackages.okular
     khal
+    khard
+    mdbook
+    meld
+    mesa-demos
+    meshlab
     nb
-    nixpkgs-review
+    ninja
     nix-diff-rs
     nix-tree-rs
-    yt-dlp
+    nixpkgs-review
+    nurl
+    openldap
+    pandoc
+    pdfarranger
+    pdfpc
+    plantuml
+    pre-commit-sort
+    prefetch-npm-deps
+    prek
+    qemu
+    ros2cli
+    rosdep
+    rustc
+    sccache
+    signal-desktop
+    slint-viewer
+    strace
+    templup
+    toml-sort
+    typst
+    typstyle
+    vcs2l
+    vdirsyncer
     watchexec
     weechat
-    typst
-    toml-sort
-    strace
-    sccache
-    rosdep
-    prek
-    prefetch-npm-deps
-    pandoc
-    openldap
-    ninja
-    mdbook
-    just
-    git-statuses
-    ghostscript
-    formatjson5
-    erdtree
-    dos2unix
-    deadnix
-    cntr
-    typstyle
-    plantuml
-    qemu
-    templup
-    vcs2l
-    khard
-    cargo-binstall
-    cargo-release
-    pre-commit-sort
-    ros2cli
-    rustc
-    vdirsyncer
+    yt-dlp
+    zeal
+    # keep-sorted end
   ];
 
   programs = {
