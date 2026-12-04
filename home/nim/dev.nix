@@ -44,6 +44,7 @@
     kdePackages.okular
     khal
     khard
+    llvmPackages_23.bintools
     mdbook
     meld
     mesa-demos

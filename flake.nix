@@ -310,7 +310,7 @@
             }
             // (
               let
-                llvm = pkgs.llvmPackages_22;
+                llvm = pkgs.llvmPackages_23;
                 gcc = {
                   stdenv = pkgs.gcc16Stdenv;
                 };
