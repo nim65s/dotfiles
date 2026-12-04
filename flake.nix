@@ -388,6 +388,7 @@
               projectRootFile = "flake.nix";
               programs = {
                 deadnix.enable = true;
+                keep-sorted.enable = true;
                 mdformat.enable = true;
                 nixfmt.enable = true;
                 nixf-diagnose.enable = true;
