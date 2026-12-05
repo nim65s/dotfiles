@@ -11,7 +11,7 @@
       acpi
       age
       bandwhich
-      binutils
+      # binutils
       broot
       cachix
       caligula
