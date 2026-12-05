@@ -83,6 +83,9 @@
 
     gh = {
       enable = true;
+      extensions = [
+        pkgs.gh-actions-lock
+      ];
       settings = {
         git_protocol = "ssh";
         prompt = "enabled";
