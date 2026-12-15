@@ -63,6 +63,7 @@
     pattern = {
       "patch-.*" = "diff";
       ".*.repos" = "yaml";
+      ".*.urdf" = "xml";
     };
   };
 
