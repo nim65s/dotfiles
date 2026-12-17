@@ -50,6 +50,7 @@
     mesa-demos
     meshlab
     nb
+    niks3
     ninja
     nix-diff-rs
     nix-eval-jobs
