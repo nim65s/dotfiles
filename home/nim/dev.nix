@@ -52,6 +52,7 @@
     nb
     ninja
     nix-diff-rs
+    nix-eval-jobs
     nix-tree-rs
     nixpkgs-review
     nurl
