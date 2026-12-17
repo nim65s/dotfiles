@@ -14,6 +14,9 @@
       [Wallet]
       Enabled=false
     '';
+    systemPackages = [
+      pkgs.gruvbox-plus-icons
+    ];
   };
 
   programs.nixvim = import ../shared/nixvim.nix { inherit lib pkgs; } // {
