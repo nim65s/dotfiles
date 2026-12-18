@@ -61,6 +61,7 @@
     pandoc
     pdfarranger
     pdfpc
+    pixi
     plantuml
     pre-commit-sort
     prefetch-npm-deps
