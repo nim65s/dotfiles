@@ -53,6 +53,7 @@
     niks3
     ninja
     nix-diff-rs
+    nix-du
     nix-eval-jobs
     nix-tree-rs
     nixpkgs-review
