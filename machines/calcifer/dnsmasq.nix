@@ -30,6 +30,18 @@
         "/epson.azv/192.168.1.3"
         "/spare.azv/192.168.1.4"
         "/totoro.azv/192.168.1.111"
+        "/datcat.fr/91.224.148.52"
+        "/datcat.fr/2a03:7220:8080:3400::1"
+        "/atuin.datcat.fr/91.224.148.52"
+        "/atuin.datcat.fr/2a03:7220:8080:3400::1"
+        "/cloud.datcat.fr/91.224.148.52"
+        "/cloud.datcat.fr/2a03:7220:8080:3400::1"
+        "/doc.datcat.fr/91.224.148.52"
+        "/doc.datcat.fr/2a03:7220:8080:3400::1"
+        "/keycloak.datcat.fr/91.224.148.52"
+        "/keycloak.datcat.fr/2a03:7220:8080:3400::1"
+        "/safe.datcat.fr/91.224.148.52"
+        "/safe.datcat.fr/2a03:7220:8080:3400::1"
       ];
       dhcp-host = [
         "18:e8:29:fd:a0:6a,kiki.azv,192.168.1.2"
