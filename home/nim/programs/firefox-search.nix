@@ -441,6 +441,21 @@
           ];
         };
 
+        "Wiktionnaire" = {
+          definedAliases = [ ":wt" ];
+          urls = [
+            {
+              template = "https://fr.wiktionary.org/w/rest.php/v1/search/title";
+              params = [
+                {
+                  name = "q";
+                  value = "{searchTerms}";
+                }
+              ];
+            }
+          ];
+        };
+
         "WordReference - enfr" = {
           icon = "https://www.wordreference.com/favicon.ico";
           definedAliases = [ ":enfr" ];
