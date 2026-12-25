@@ -85,6 +85,6 @@ output "DP-1" {
     scale 1.5
 }
 output "DP-2" {
-    position x=3840 y=0
+    position x=4480 y=0
     scale 1.5
 }
