@@ -9,7 +9,6 @@ python3Packages.buildPythonApplication (_finalAttrs: {
   pname = "gazebros2nix";
   version = "0-unstable-2026-08-14";
   pyproject = true;
-  __structuredAttrs = true;
 
   src = fetchFromGitHub {
     owner = "Gepetto";
