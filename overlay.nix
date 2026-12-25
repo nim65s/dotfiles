@@ -19,6 +19,18 @@ in
   inherit (rosPkgs.python3Packages) bloom rosdep;
   inherit (flakoboros.packages."${final.stdenv.system}") flakoboros;
 
+  # https://github.com/NixOS/nixpkgs/pull/607276
+  deluge-gtk = prev.deluge-gtk.overrideAttrs {
+    pname = "deluge";
+  };
+  nix-du = prev.nix-du.overrideAttrs { doCheck = false; };
+  # https://github.com/NixOS/nixpkgs/pull/607305
+  iosevka = prev.iosevka.overrideAttrs (super: {
+    buildPhase =
+      builtins.replaceStrings [ "--targets ttf::\"$pname\" --" ] [ "-- ttf::\"$pname\"" ]
+        super.buildPhase;
+  });
+
   ethercat = prev.ethercat.overrideAttrs (super: {
     configureFlags = (super.configureFlags or [ ]) ++ [
       "--with-kmod-dir=${final.kmod}/bin"
