@@ -71,6 +71,7 @@
     ros2cli
     rosdep
     rustc
+    sable-desktop
     sccache
     signal-desktop
     slint-viewer
