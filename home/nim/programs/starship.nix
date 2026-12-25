@@ -1,10 +1,28 @@
 {
+  lib,
+  ...
+}:
+{
   programs.starship = {
     presets = [
       "nerd-font-symbols"
     ];
     settings = {
-      format = "┬─ $all$vcs$time$line_break╰─ $jobs$battery$status$container$os$shell$character";
+      format = lib.join "" [
+        "┬─ "
+        "$all"
+        "$vcs"
+        "$time"
+        "$line_break"
+        "╰─ "
+        "$jobs"
+        "$battery"
+        "$status"
+        "$container"
+        "$os"
+        "$shell"
+        "$character"
+      ];
       time.disabled = false;
       status.disabled = false;
       package.disabled = true;
