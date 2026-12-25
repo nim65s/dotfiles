@@ -4,7 +4,7 @@
       "nerd-font-symbols"
     ];
     settings = {
-      format = "┬─ $all$time$line_break╰─ $jobs$battery$status$container$os$shell$character";
+      format = "┬─ $all$vcs$time$line_break╰─ $jobs$battery$status$container$os$shell$character";
       time.disabled = false;
       status.disabled = false;
       package.disabled = true;
@@ -16,6 +16,10 @@
       };
       username.format = "[$user]($style)@";
       hostname.ssh_symbol = "";
+      vcs.order = [
+        "jj"
+        "git"
+      ];
     };
   };
 }
