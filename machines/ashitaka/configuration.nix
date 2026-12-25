@@ -106,11 +106,11 @@
   virtualisation = {
     docker.enable = true;
     incus.enable = true;
-    virtualbox.host = {
-      enable = true;
-      addNetworkInterface = false;
-      enableKvm = true;
-    };
+    # virtualbox.host = {
+    #   enable = true;
+    #   addNetworkInterface = false;
+    #   enableKvm = true;
+    # };
   };
 
   # clan dev tests
