@@ -107,6 +107,7 @@
       ipa = "ip address";
       ipr = "ip route";
       ipy = "ipython";
+      jp = "jj git push";
       jst = "jj status";
       ldaph = "ldapsearch -H ldaps://ldap2.laas.fr -LLL -x -b ou=hosts,dc=laas,dc=fr cn=";
       ldapm = "ldapsearch -H ldaps://ldap2.laas.fr -LLL -x -b ou=machines,dc=laas,dc=fr cn=";
