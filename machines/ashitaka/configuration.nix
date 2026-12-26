@@ -115,6 +115,7 @@
 
   # clan dev tests
   nix = {
+    distributedBuilds = true;
     settings = {
       auto-allocate-uids = true;
       experimental-features = [
