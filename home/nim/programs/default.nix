@@ -67,6 +67,16 @@ in
         user = {
           inherit (config.programs.git.settings.user) name email;
         };
+        # https://isaaccorbrey.com/notes/jujutsu-megamerges-for-fun-and-profit#how-do-i-keep-all-this-crap-up-to-date
+        aliases.restack = [
+          "rebase"
+          "--onto"
+          "trunk()"
+          "--source"
+          "roots(trunk()..) & mutable()"
+          "--simplify-parents"
+        ];
+        # https://v5.chriskrycho.com/journal/jujutsu-megamerges-and-jj-absorb/
         git.private-commits = "description('nim:*') | description('megamerge')";
         ui.default-command = "log";
         # https://arialdo.codeberg.page/ju-ju-tsu/appendix/log.html
