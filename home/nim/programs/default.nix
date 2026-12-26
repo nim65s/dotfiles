@@ -67,6 +67,7 @@ in
         user = {
           inherit (config.programs.git.settings.user) name email;
         };
+        git.private-commits = "description('nim:*') | description('megamerge')";
         ui.default-command = "log";
         # https://arialdo.codeberg.page/ju-ju-tsu/appendix/log.html
         templates.log = "simple_log";
