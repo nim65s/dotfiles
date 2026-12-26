@@ -28,3 +28,5 @@ xmonad-x86_64-linux
 .config/gtk-3.0/bookmarks
 .config/fish/fish_variables
 .config/helix/runtime
+.jj*
+JJ*
