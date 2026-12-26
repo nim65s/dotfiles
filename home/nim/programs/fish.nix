@@ -107,6 +107,8 @@
       ipa = "ip address";
       ipr = "ip route";
       ipy = "ipython";
+      jf = "jj git fetch --all-remotes --tracked";
+      jlp = "jj git push -o merge_request.create -o merge_request.merge_when_pipeline_succeeds";
       jp = "jj git push";
       jst = "jj status";
       ldaph = "ldapsearch -H ldaps://ldap2.laas.fr -LLL -x -b ou=hosts,dc=laas,dc=fr cn=";
