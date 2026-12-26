@@ -114,10 +114,14 @@
   };
 
   # clan dev tests
-  nix.settings.auto-allocate-uids = true;
-  nix.settings.experimental-features = [
-    "auto-allocate-uids"
-    "cgroups"
-  ];
-  nix.settings.system-features = [ "uid-range" ];
+  nix = {
+    settings = {
+      auto-allocate-uids = true;
+      experimental-features = [
+        "auto-allocate-uids"
+        "cgroups"
+      ];
+      system-features = [ "uid-range" ];
+    };
+  };
 }
