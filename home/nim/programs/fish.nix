@@ -107,6 +107,10 @@
       ipa = "ip address";
       ipr = "ip route";
       ipy = "ipython";
+      jc = {
+        expansion = "jj commit -m '%'";
+        setCursor = true;
+      };
       jf = "jj git fetch --all-remotes --tracked";
       jlp = "jj git push -o merge_request.create -o merge_request.merge_when_pipeline_succeeds";
       jp = "jj git push";
