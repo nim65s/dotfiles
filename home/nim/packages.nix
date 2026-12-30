@@ -101,6 +101,7 @@
           pandas
           pip
           pyarrow
+          pygithub
           pytest
           pyyaml
           tabulate
